@@ -1,11 +1,14 @@
 // Service Worker — Mes Dépenses
 // Permet l'utilisation hors-ligne après la première visite
 
-const CACHE_NAME = 'depenses-v1';
+const CACHE_NAME = 'depenses-v2';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
+  '/D-pense-suiv/',
+  '/D-pense-suiv/index.html',
+  '/D-pense-suiv/manifest.json',
+  '/D-pense-suiv/icon-180.png',
+  '/D-pense-suiv/icon-192.png',
+  '/D-pense-suiv/icon-512.png',
   'https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap'
 ];
 
